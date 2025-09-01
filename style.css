@@ -1,0 +1,7 @@
+body {
+  background: linear-gradient(135deg, #ffcb05, #2a75bb);
+  min-height: 100vh;
+  margin: 0;
+  font-family: 'Press Start 2P', sans-serif;
+  color: white;
+}
